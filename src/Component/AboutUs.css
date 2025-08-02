@@ -1,0 +1,222 @@
+.about-section {
+    background-color: #f8f9fa;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.about-image {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.about-title {
+    font-weight: 700;
+    font-size: 2.5rem;
+    color: #5c5c5c;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    max-width: 900px;
+    margin: 0 auto;
+    color: #333;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+@media (max-width: 576px) {
+    .about-title {
+        font-size: 2rem;
+    }
+
+    .about-text {
+        font-size: 0.95rem;
+        padding: 0 15px;
+    }
+
+    .about-image {
+        max-width: 100%;
+        height: 250px;
+        /* object-fit: contain; */
+        display: block;
+    }
+}
+
+@media (max-width:400px) {
+    .about-image {
+        max-width: 100%;
+        height: 230px;
+        /* object-fit: contain; */
+        display: block;
+    }
+}
+
+@media (max-width:300px) {
+    .about-image {
+        max-width: 100%;
+        height: 200px;
+        /* object-fit: contain; */
+        display: block;
+    }
+}
+
+@media (max-width:230px) {
+    .about-image {
+        max-width: 100%;
+        height: 100px;
+        /* object-fit: contain; */
+        display: block;
+    }
+}
+
+.achievements-section {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 60px 15px;
+}
+
+.achievements-title {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: #333;
+    margin-right: 30px;
+}
+
+@media (max-width: 768px) {
+    .achievements-title {
+        writing-mode: horizontal-tb;
+        transform: none;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width:576px) {
+    .achievements-title {
+        writing-mode: horizontal-tb;
+        transform: none;
+        text-align: center;
+        width: 100%;
+        margin-bottom: 30px;
+    }
+}
+
+.achievement-item {
+    height: 150px;
+    background-color: white;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    /* transition: all 0.4s ease; */
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Individual Hover Backgrounds */
+.item-1:hover {
+    background-image: url('https://chiripalgroup.com/img/founding-visionary.png');
+}
+
+.item-2:hover {
+    background-image: url('https://chiripalgroup.com/img/textile.png');
+}
+
+.item-3:hover {
+    background-image: url('https://chiripalgroup.com/img/packaging-eminence.png');
+}
+
+.item-4:hover {
+    background-image: url('https://chiripalgroup.com/img/educational-foray.png');
+}
+
+.item-5:hover {
+    background-image: url('https://chiripalgroup.com/img/towel-artistry.png');
+}
+
+.item-6:hover {
+    background-image: url('https://chiripalgroup.com/img/financial-prowess.png');
+}
+
+
+
+.achievement-heading {
+    font-weight: 600;
+    font-size: 1.2rem;
+    z-index: 2;
+    position: relative;
+}
+
+.achievement-date {
+    font-weight: 500;
+    float: right;
+    color: #6c757d;
+    z-index: 2;
+    position: relative;
+}
+
+.achievement-description {
+    margin-top: 8px;
+    font-size: 0.95rem;
+    color: #444;
+    z-index: 2;
+    position: relative;
+}
+
+.achievement-item:hover .achievement-heading,
+.achievement-item:hover .achievement-date,
+.achievement-item:hover .achievement-description {
+    color: white !important;
+    transition: color 0.4s ease;
+}
+
+
+/* Optional dark overlay for text visibility */
+.achievement-item::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.85);
+    transition: background 0.4s ease;
+    z-index: 1;
+}
+
+.achievement-item:hover::before {
+    background: rgba(255, 255, 255, 0);
+}
+
+.team-card {
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border: none;
+    transition: transform 0.3s;
+}
+
+/* .team-card:hover {
+            transform: translateY(-5px);
+        } */
+
+.team-img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.team-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+}
+
+@media (max-width: 767.98px) {
+    .carousel-inner .carousel-item>.row {
+        flex-direction: column;
+        align-items: center;
+    }
+}
